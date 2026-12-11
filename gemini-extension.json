@@ -1,0 +1,11 @@
+{
+  "name": "forwardmailto",
+  "version": "1.0.0",
+  "description": "Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram. Check DNS and delivery in Gemini CLI and prepare routing changes for you or your team.",
+  "mcpServers": {
+    "forwardmailto": {
+      "type": "http",
+      "url": "https://forwardmail.to/mcp"
+    }
+  }
+}
